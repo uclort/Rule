@@ -1,8 +1,8 @@
 #########################################
 # Converted for Shadowrocket by https://github.com/uclort/Rule
 # Sukka's Ruleset - Stream Services IPs: Taiwan
-# Last Updated: 2026-11-30T09:44:05.579Z
-# Size: 1
+# Last Updated: 2026-12-17T15:29:00.187Z
+# Size: 0
 # License: AGPL 3.0
 # Homepage: https://ruleset.skk.moe
 # GitHub: https://github.com/SukkaW/Surge
@@ -16,7 +16,6 @@
 # - Friday TW
 # - MangaFox
 #
-# $content-hash-v1$:zN26X1ONO4G5x3yzhWwLHF529MB-bwOAxPMFZCodoi8$
+# $content-hash-v1$:DllHhlRR-z8dofFPMtQq4Z0EeuzRrpSE17KryW_j180$
 #########################################
-DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
 ################## EOF ##################
